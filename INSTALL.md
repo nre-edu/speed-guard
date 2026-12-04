@@ -72,6 +72,6 @@ Pass the single-file text as the system prompt (system message). No discovery me
 
 | Skill | Zip (paths A, skills upload) | Text-only zip (no code) | Single-file text (paths D, E) | Cursor rule (path C) |
 |---|---|---|---|---|
-| `speed-guard` | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.zip (28 KB) | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard-text-only.zip | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.md (5,183 words) | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.mdc |
+| `speed-guard` | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.zip (35 KB) | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard-text-only.zip | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.md (7,182 words) | https://raw.githubusercontent.com/nre-edu/speed-guard/main/install/speed-guard.mdc |
 
 These links follow branch `main`, which always holds the latest version. For a fixed version, replace `main` in these URLs with a release tag or commit hash.

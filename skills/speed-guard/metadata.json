@@ -1,6 +1,6 @@
 {
   "name": "speed-guard",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Arabic-first performance guard for web apps and sites built with AI. Follows each request from browser to database and back, and keeps every stop fast at the project's real size (light, growing, heavy) without over-engineering: indexes and queries in loops, bounded lists and pagination, caching, response size and images, fonts and JS weight, loading/empty/error states. Covers Postgres/Supabase, MySQL/MariaDB with PHP or Laravel, Node/Next.js/Vite and shared hosting such as Hostinger. Use whenever you create or change tables, migrations, queries, ORM calls, API routes, data fetching, any list/table/feed/search of records, image upload or display, page assets, or loading states; and when the user says the app or page is slow or asks for a performance review before launch. Not for pure styling or copy edits, security reviews, or server capacity planning. Triggers: slow, performance, PageSpeed, Lighthouse, N+1, بطيء, تقيل, بيهنج, بياخد وقت يحمّل, سرّع الموقع, راجع الأداء.",
   "language": "ar",
   "license": "MIT",
@@ -34,17 +34,22 @@
     {
       "file": "references/database-mysql.md",
       "title": "MySQL وPHP واستضافة مشتركة",
-      "summary": "فهارس InnoDB، PDO وEloquent، cursorPaginate، SQL بالمؤشر، EXPLAIN، وقيود الاستضافة المشتركة. يُقرأ لمشاريع MySQL وPHP."
+      "summary": "فهارس InnoDB، PDO وEloquent، الدوال المساعدة التي تستعلم داخل الحلقة، التقسيم الوهمي، cursorPaginate، المهام الدورية بلا كتابة في كل طلب، وقيود الاستضافة المشتركة. يُقرأ لمشاريع MySQL وPHP."
     },
     {
       "file": "references/caching.md",
       "title": "التخزين المؤقت",
-      "summary": "تصنيف البيانات بسؤالين، الطبقات، .htaccess وLiteSpeed، وخطة التحديث. يُقرأ قبل إضافة أي تخزين مؤقت."
+      "summary": "تصنيف البيانات بسؤالين، الكاش داخل الطلب، ملفات JSON الكبيرة، الطبقات، Service Worker، .htaccess وLiteSpeed، وخطة التحديث. يُقرأ قبل إضافة أي تخزين مؤقت."
     },
     {
       "file": "references/browser-delivery.md",
       "title": "المتصفح والأصول",
-      "summary": "الصور والخطوط العربية والسكربتات وCSS وتقسيم الحزم وحالات الواجهة والقياس. يُقرأ للمحطتين 3 و4 وللصفحات الثابتة."
+      "summary": "الصور (ومنها شفافية PNG في GD) والخطوط العربية والسكربتات وCSS وتقسيم الحزم وحالات الواجهة والتبويبات والقياس. يُقرأ للمحطتين 3 و4 وللصفحات الثابتة."
+    },
+    {
+      "file": "references/scaling.md",
+      "title": "التوسّع: نامٍ وكثيف",
+      "summary": "ما يُضاف في كل محطة عندما يكبر المشروع. يُقرأ فقط إن كان المستوى نامٍ أو كثيف."
     }
   ]
 }
