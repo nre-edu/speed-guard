@@ -1,0 +1,18 @@
+{
+  "_note": "Manual trigger test set. Run each prompt against your target environment and record whether the skill activated.",
+  "should_trigger": [
+    "اعمل جدول للحجوزات في Supabase وصفحة تعرضها",
+    "الصفحة الرئيسية للموقع بتاخد وقت عشان تحمّل",
+    "Add a customers list page with Laravel and MySQL",
+    "Our PageSpeed score is 41 on mobile, fix it",
+    "راجع أداء المشروع قبل الإطلاق",
+    "خلّي المستخدمين يرفعوا صورة شخصية"
+  ],
+  "should_not_trigger": [
+    "غيّر لون زرار الدخول للأزرق الغامق",
+    "راجع المشروع أمنيًا قبل الإطلاق",
+    "كام core محتاج في الـ VPS لعشرة آلاف مستخدم؟",
+    "اكتب سكربت يستورد ملف CSV مرة واحدة",
+    "ترجم صفحة من نحن للإنجليزي"
+  ]
+}
